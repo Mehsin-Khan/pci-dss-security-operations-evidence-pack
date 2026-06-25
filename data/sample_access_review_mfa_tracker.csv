@@ -1,0 +1,19 @@
+Review ID,PCI Reference,System/Application,User Type,Privileged Access,MFA Enabled,Review Period,Reviewer,Exceptions Found,Remediation Ticket,Closure Status,Evidence ID,Notes
+UAR-0001,PCI DSS 8.2,EDR Console,Service Account,No,Yes,2026-Q1,IAM Lead,None,,Closed,EVD-PCI-0065,Evidence uses synthetic users only.
+UAR-0002,PCI DSS 8.6,Cloud Subscription,Employee,Yes,Yes,Monthly-Jun-2026,SOC Manager,None,,Closed,EVD-PCI-0053,Reviewer sign-off captured.
+UAR-0003,PCI DSS 8.4,Privileged VPN,Admin,No,No,Monthly-Jun-2026,Compliance Manager,Missing approval,GPT-IAM-2124,In Progress,EVD-PCI-0102,Exception approved but expiry must be tracked.
+UAR-0004,PCI DSS 8.2,Data Warehouse,Employee,No,No,2026-Q2,IAM Lead,Missing approval,GPT-IAM-2117,In Progress,EVD-PCI-0109,Exception approved but expiry must be tracked.
+UAR-0005,PCI DSS 8.2,Ticketing Platform,Contractor,No,Yes,2026-Q2,App Owner,None,,Closed,EVD-PCI-0061,Exception approved but expiry must be tracked.
+UAR-0006,PCI DSS 7.3,Settlement Portal,Third-Party Support,No,Yes,2026-Q2,IAM Lead,None,,Closed,EVD-PCI-0101,Follow-up required before quarterly reporting.
+UAR-0007,PCI DSS 8.2,Data Warehouse,Contractor,No,Yes,2026-Q1,IAM Lead,None,,Closed,EVD-PCI-0041,Exception approved but expiry must be tracked.
+UAR-0008,PCI DSS 8.4,SIEM,Third-Party Support,No,Yes,2026-Q1,App Owner,None,,Closed,EVD-PCI-0067,Exception approved but expiry must be tracked.
+UAR-0009,PCI DSS 8.2,Cloud Subscription,Admin,Yes,No,2026-Q1,SOC Manager,MFA gap,GPT-IAM-2203,In Progress,EVD-PCI-0041,Follow-up required before quarterly reporting.
+UAR-0010,PCI DSS 8.2,Payment Gateway Admin,Admin,No,Yes,Monthly-Jun-2026,IAM Lead,MFA gap,GPT-IAM-2234,Open,EVD-PCI-0022,Evidence uses synthetic users only.
+UAR-0011,PCI DSS 8.6,Intune,Employee,No,Yes,2026-Q2,SOC Manager,None,,Closed,EVD-PCI-0090,Exception approved but expiry must be tracked.
+UAR-0012,PCI DSS 8.6,SIEM,Service Account,No,Yes,2026-Q2,IAM Lead,None,,Closed,EVD-PCI-0067,Evidence uses synthetic users only.
+UAR-0013,PCI DSS 8.4,Vulnerability Scanner,Service Account,No,No,2026-Q2,IAM Lead,None,,Closed,EVD-PCI-0087,Follow-up required before quarterly reporting.
+UAR-0014,PCI DSS 8.6,Cloud Subscription,Admin,No,No,2026-Q2,IAM Lead,Excess privilege,GPT-IAM-2074,Closed,EVD-PCI-0109,Follow-up required before quarterly reporting.
+UAR-0015,PCI DSS 8.6,Data Warehouse,Third-Party Support,No,Yes,Monthly-Jun-2026,SOC Manager,None,,Closed,EVD-PCI-0109,Evidence uses synthetic users only.
+UAR-0016,PCI DSS 7.2,EDR Console,Contractor,Yes,No,2026-Q1,IAM Lead,None,,Closed,EVD-PCI-0042,Evidence uses synthetic users only.
+UAR-0017,PCI DSS 8.6,Settlement Portal,Third-Party Support,No,Yes,2026-Q2,SOC Manager,None,,Closed,EVD-PCI-0001,Evidence uses synthetic users only.
+UAR-0018,PCI DSS 8.6,Settlement Portal,Contractor,No,Yes,2026-Q2,SOC Manager,Dormant account,GPT-IAM-2166,In Progress,EVD-PCI-0094,Evidence uses synthetic users only.

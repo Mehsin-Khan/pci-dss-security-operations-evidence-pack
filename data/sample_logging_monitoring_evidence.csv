@@ -1,0 +1,19 @@
+Log Source ID,PCI Reference,System/Application,Log Source Type,SIEM Integrated,Last Event Received,Retention Requirement,Retention Configured,Alert Use Case,Monitoring Owner,Gap,Evidence ID,Status
+LOGSRC-0001,PCI DSS 10.5,Cloud Subscription,Vulnerability Scanner,Yes,2026-06-24 00:00,90 days searchable + 12 months archive,Configured,Critical vulnerability alert,IAM Team,Retention not confirmed,EVD-PCI-0005,Attention Needed
+LOGSRC-0002,PCI DSS 10.7,Ticketing Platform,Server OS,Yes,2026-06-24 00:00,90 days searchable + 12 months archive,Configured,Firewall deny spike,IAM Team,No recent events,EVD-PCI-0056,Attention Needed
+LOGSRC-0003,PCI DSS 10.5,SIEM,Database,Yes,2026-06-26 00:00,365 days archive,Under Review,Log source silence,SOC / SIEM Team,None,EVD-PCI-0088,Healthy
+LOGSRC-0004,PCI DSS 11.5,Privileged VPN,Identity Provider,Yes,2026-06-23 00:00,90 days searchable + 12 months archive,Configured,Admin change event,Infrastructure Security,No recent events,EVD-PCI-0056,Attention Needed
+LOGSRC-0005,PCI DSS 10.3,Data Warehouse,DLP,Yes,2026-06-26 00:00,90 days searchable + 12 months archive,Not Confirmed,Privileged login anomaly,Endpoint Security,None,EVD-PCI-0048,Healthy
+LOGSRC-0006,PCI DSS 10.2,Settlement Portal,Ticketing,Partial,2026-06-26 00:00,365 days archive,Under Review,Privileged login anomaly,IAM Team,No recent events,EVD-PCI-0088,Attention Needed
+LOGSRC-0007,PCI DSS 10.5,Payment Gateway Admin,Vulnerability Scanner,No,2026-06-24 00:00,90 days searchable + 12 months archive,Under Review,Log source silence,Infrastructure Security,Critical source not reporting,EVD-PCI-0021,Critical Gap
+LOGSRC-0008,PCI DSS 10.5,EDR Console,Identity Provider,Yes,2026-06-26 00:00,180 days searchable,Not Confirmed,Firewall deny spike,Infrastructure Security,None,EVD-PCI-0017,Healthy
+LOGSRC-0009,PCI DSS 10.4,Payment Gateway Admin,Identity Provider,No,2026-06-26 00:00,365 days archive,Not Confirmed,Admin change event,IAM Team,Critical source not reporting,EVD-PCI-0089,Critical Gap
+LOGSRC-0010,PCI DSS 10.3,Cloud Subscription,Firewall,Yes,2026-06-23 00:00,365 days archive,Not Confirmed,Critical vulnerability alert,IAM Team,Parser issue,EVD-PCI-0012,Attention Needed
+LOGSRC-0011,PCI DSS 10.7,EDR Console,Vulnerability Scanner,Yes,2026-06-26 00:00,90 days searchable + 12 months archive,Configured,Malware detection,Infrastructure Security,None,EVD-PCI-0005,Healthy
+LOGSRC-0012,PCI DSS 10.2,Core Payment API,Ticketing,Yes,2026-06-26 00:00,180 days searchable,Under Review,Privileged login anomaly,SOC / SIEM Team,None,EVD-PCI-0017,Healthy
+LOGSRC-0013,PCI DSS 10.7,Core Payment API,DLP,No,2026-06-26 00:00,90 days searchable + 12 months archive,Not Confirmed,Data exfiltration pattern,Endpoint Security,Retention not confirmed,EVD-PCI-0005,Critical Gap
+LOGSRC-0014,PCI DSS 10.4,Ticketing Platform,EDR,Yes,2026-06-25 00:00,90 days searchable + 12 months archive,Not Confirmed,Admin change event,SOC / SIEM Team,None,EVD-PCI-0044,Healthy
+LOGSRC-0015,PCI DSS 10.4,Privileged VPN,Proxy,Yes,2026-06-26 00:00,365 days archive,Configured,Data exfiltration pattern,Infrastructure Security,None,EVD-PCI-0103,Healthy
+LOGSRC-0016,PCI DSS 10.5,Database Cluster,Firewall,Yes,2026-06-19 00:00,180 days searchable,Not Confirmed,Log source silence,Endpoint Security,No recent events,EVD-PCI-0040,Attention Needed
+LOGSRC-0017,PCI DSS 10.3,Cloud Subscription,Cloud Control Plane,Yes,2026-06-12 00:00,365 days archive,Not Confirmed,Critical vulnerability alert,Infrastructure Security,Retention not confirmed,EVD-PCI-0103,Attention Needed
+LOGSRC-0018,PCI DSS 10.2,Settlement Portal,Server OS,Yes,2026-06-26 00:00,90 days searchable + 12 months archive,Not Confirmed,Data exfiltration pattern,SOC / SIEM Team,None,EVD-PCI-0023,Healthy

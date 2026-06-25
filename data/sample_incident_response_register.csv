@@ -1,0 +1,11 @@
+Incident ID,PCI Reference,Incident Type,Detection Source,Severity,Date Opened,Date Closed,Containment Evidence,RCA Completed,Lessons Learned Completed,Evidence ID,Status,Notes
+INC-0001,PCI DSS 12.10.2,Malware alert,SOC Analyst,Medium,2026-05-26,2026-06-07,Account disabled ticket,Yes,Yes,EVD-PCI-0017,Closed,Synthetic incident for evidence readiness.
+INC-0002,PCI DSS 12.10.7,DLP alert,DLP Tool,High,2026-06-04,2026-06-12,SIEM timeline export,Yes,Yes,EVD-PCI-0084,Closed,RCA quality review required.
+INC-0003,PCI DSS 12.10.2,Malware alert,SIEM,Critical,2026-06-07,2026-06-14,Containment not required,Yes,Yes,EVD-PCI-0057,Closed,No cardholder data used.
+INC-0004,PCI DSS 10.7,EDR isolation event,SOC Analyst,Medium,2026-04-08,2026-04-13,Containment not required,No,No,EVD-PCI-0065,Lessons Learned Pending,No cardholder data used.
+INC-0005,PCI DSS 12.10.2,Vulnerability exploitation attempt,User Report,Medium,2026-03-19,2026-03-23,Containment not required,Yes,No,EVD-PCI-0001,Closed,Synthetic incident for evidence readiness.
+INC-0006,PCI DSS 12.10.5,Unauthorized access attempt,EDR Console,High,2026-03-11,2026-03-18,Account disabled ticket,No,No,EVD-PCI-0042,Closed,Action item linked to CAPA tracker.
+INC-0007,PCI DSS 12.10,Suspicious login,SOC Analyst,Critical,2026-06-21,2026-06-23,EDR isolation evidence,Yes,Yes,EVD-PCI-0012,Closed,Action item linked to CAPA tracker.
+INC-0008,PCI DSS 12.10,EDR isolation event,User Report,Medium,2026-05-08,2026-05-19,SIEM timeline export,Yes,Yes,EVD-PCI-0010,Closed,No cardholder data used.
+INC-0009,PCI DSS 12.10.2,EDR isolation event,EDR Console,Medium,2026-02-27,2026-03-06,EDR isolation evidence,Not Required,No,EVD-PCI-0048,Lessons Learned Pending,Synthetic incident for evidence readiness.
+INC-0010,PCI DSS 10.7,Phishing report,EDR Console,High,2026-05-08,2026-05-09,Containment not required,Yes,No,EVD-PCI-0065,Closed,Action item linked to CAPA tracker.
